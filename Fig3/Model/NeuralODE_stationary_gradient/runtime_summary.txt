@@ -1,0 +1,3 @@
+Total time : 13.12 min (787.09 sec)
+Avg/epoch  : 1.959 sec
+Epochs     : 400

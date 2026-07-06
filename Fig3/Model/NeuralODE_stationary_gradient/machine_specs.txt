@@ -1,0 +1,13 @@
+Python     : 3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]
+Platform   : Linux-6.6.122+-x86_64-with-glibc2.35
+Processor  : x86_64
+CPU logical: 12
+RAM total  : 83.47 GB
+Torch      : 2.11.0+cu128
+CUDA avail.: True
+CUDA ver   : 12.8
+cuDNN ver  : 91900
+Device     : cuda
+Seed       : 42
+GPU count  : 1
+  - #0: NVIDIA A100-SXM4-40GB (39.49 GB)
